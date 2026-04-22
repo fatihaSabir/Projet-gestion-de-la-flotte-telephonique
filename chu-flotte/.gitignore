@@ -1,0 +1,28 @@
+# Node / React
+node_modules/
+dist/
+build/
+coverage/
+
+# Env
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Laravel
+vendor/
+storage/logs/
+storage/framework/
+bootstrap/cache/*.php
+
+# System
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
